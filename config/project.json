@@ -17,8 +17,8 @@
   ],
   "tool_versions": {
     "typst": "0.15.1",
-    "typstyle": "0.15.1",
-    "tinymist": "0.15.8"
+    "typstyle": "0.15.3",
+    "tinymist": "0.15.12"
   },
   "corrections_output": "build/herstein-1972.corrections.pdf",
   "corrections_entry": "content/corrections.typ",
@@ -33,12 +33,12 @@
       "archive": true
     },
     "typstyle": {
-      "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.1/typstyle-x86_64-unknown-linux-gnu",
-      "sha256": "213c11bc2c64f7237c382b4bb1d06991530ed9d44d3a05204ca3c19615d55b99"
+      "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-gnu",
+      "sha256": "e605da8ac55815bd343596210211994af02b54069bfd306f71d07c16542f74c2"
     },
     "tinymist": {
-      "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.8/tinymist-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "2428932e8d8b593ebc1ac4eed41fb9d3584166e1044bbcdef740b7296c348295",
+      "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "95f98715f2bc3ecff528124dd691db074c15de1fe0ed2dfa8be43dda6dbbb967",
       "archive": true
     }
   },
